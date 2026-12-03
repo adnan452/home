@@ -1,0 +1,531 @@
+
+<div class="ppg-site">
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600&display=swap');
+
+.ppg-site{
+  --orange:#ff6900;
+  --dark:#171717;
+  --light:#fff8f2;
+  font-family:'DM Sans',Arial,sans-serif;
+  color:#191919;
+  width:100%;
+  overflow:hidden;
+  background:#fff;
+}
+.ppg-site *{box-sizing:border-box}
+.ppg-site img{width:100%;display:block;object-fit:cover}
+.ppg-site a{text-decoration:none;color:inherit}
+.ppg-site button{font-family:inherit}
+.ppg-container{width:92%;max-width:1250px;margin:auto}
+.ppg-label{color:var(--orange);font-size:13px;font-weight:800;letter-spacing:2px;text-transform:uppercase}
+.ppg-heading{font-size:clamp(28px,3vw,42px);line-height:1.12;margin:10px 0;font-weight:800;letter-spacing:-1.2px}
+.ppg-description{font-size:15px;line-height:1.8;color:#666}
+.ppg-btn{
+ display:inline-block;background:var(--orange);color:#fff!important;
+ padding:14px 24px;border-radius:40px;font-size:13px;font-weight:700;
+ transition:.3s;border:1px solid var(--orange)
+}
+.ppg-btn:hover{background:#171717;border-color:#171717;transform:translateY(-3px)}
+.ppg-outline{
+ display:inline-block;padding:13px 23px;border:1px solid #ddd;
+ border-radius:40px;font-size:13px;font-weight:700;background:white;
+ transition:.3s
+}
+.ppg-outline:hover{border-color:var(--orange);color:var(--orange)}
+.ppg-section{padding:75px 0}
+.ppg-center{text-align:center}
+
+/* HEADER */
+.ppg-header{
+ background:#fff;position:relative;z-index:5;
+ border-bottom:1px solid #f1f1f1
+}
+.ppg-nav{
+ min-height:85px;display:flex;align-items:center;
+ justify-content:space-between;gap:25px
+}
+.ppg-logo{display:flex;align-items:center;gap:9px;min-width:195px}
+.ppg-logo-icon{
+ width:43px;height:43px;border:5px solid var(--orange);
+ border-radius:50%;display:flex;align-items:center;
+ justify-content:center;color:var(--orange);font-size:22px
+}
+.ppg-logo-text{font-size:19px;line-height:1.05;font-weight:800}
+.ppg-logo-text small{display:block;color:var(--orange);font-size:10px;letter-spacing:4px;margin-top:5px}
+.ppg-menu{display:flex;gap:23px;align-items:center;flex-wrap:wrap}
+.ppg-menu a{font-size:12px;font-weight:700;transition:.2s}
+.ppg-menu a:hover{color:var(--orange)}
+.ppg-header-right{display:flex;align-items:center;gap:15px}
+.ppg-phone{font-size:12px;font-weight:700;white-space:nowrap}
+.ppg-phone span{color:var(--orange);margin-right:5px}
+
+/* HERO */
+.ppg-hero{
+ position:relative;min-height:500px;display:flex;align-items:center;
+ background:linear-gradient(90deg,#fff8f2 0%,rgba(255,248,242,.96) 34%,rgba(255,248,242,.08) 72%),
+ url('https://images.unsplash.com/photo-1594035910387-fea47794261f?w=1800&q=90') center 48%/cover;
+}
+.ppg-hero-content{width:50%;max-width:600px;padding:65px 0}
+.ppg-hero h1{font-size:clamp(42px,6vw,76px);line-height:.99;letter-spacing:-3px;margin:15px 0;font-weight:800}
+.ppg-hero h1 em{font-family:'Playfair Display',serif;color:var(--orange);font-weight:600}
+.ppg-hero p{font-size:16px;line-height:1.8;color:#555;max-width:450px}
+.ppg-hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}
+.ppg-trust{margin-top:28px;font-size:12px;font-weight:600;color:#555}
+.ppg-trust strong{color:var(--orange)}
+.ppg-hero-shape{
+ position:absolute;width:300px;height:300px;border:1px solid rgba(255,105,0,.35);
+ border-radius:50%;right:34%;top:12%;pointer-events:none
+}
+
+/* ABOUT */
+.ppg-about-grid{display:grid;grid-template-columns:1fr 1.2fr .75fr;gap:35px;align-items:center}
+.ppg-about-image{height:330px;border-radius:18px;overflow:hidden}
+.ppg-about-image img{height:100%}
+.ppg-about-points{border-left:1px solid #eee;padding-left:25px}
+.ppg-point{display:flex;align-items:center;gap:12px;margin:18px 0;font-size:13px;font-weight:600}
+.ppg-point-icon{
+ width:36px;height:36px;flex-shrink:0;background:#fff0e5;
+ border-radius:50%;display:flex;align-items:center;justify-content:center;
+ color:var(--orange);font-size:17px
+}
+
+/* SERVICES */
+.ppg-services{background:#fffaf6}
+.ppg-service-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:15px;margin-top:35px}
+.ppg-service-card{
+ text-align:center;background:white;border:1px solid #f1efed;
+ border-radius:15px;padding:25px 12px 23px;
+ box-shadow:0 7px 22px rgba(0,0,0,.05);transition:.3s
+}
+.ppg-service-card:hover{transform:translateY(-7px);border-color:#ffd2b5}
+.ppg-service-icon{font-size:34px;color:var(--orange);margin-bottom:13px}
+.ppg-service-card h3{font-size:15px;line-height:1.35;margin:0 0 9px}
+.ppg-service-card p{font-size:12px;line-height:1.6;color:#777;margin:0}
+
+/* GALLERY */
+.ppg-gallery{background:#171717;color:white;position:relative}
+.ppg-gallery-grid{
+ display:grid;grid-template-columns:repeat(4,1fr);
+ grid-template-rows:180px 180px;gap:12px;margin-top:30px
+}
+.ppg-gallery-grid a{overflow:hidden;border-radius:10px;position:relative}
+.ppg-gallery-grid a:first-child{grid-row:span 2}
+.ppg-gallery-grid img{height:100%;transition:.5s}
+.ppg-gallery-grid a:hover img{transform:scale(1.08)}
+.ppg-gallery-grid a:after{
+ content:'View Image';position:absolute;inset:0;background:rgba(0,0,0,.4);
+ display:flex;align-items:center;justify-content:center;
+ color:white;font-size:14px;font-weight:700;opacity:0;transition:.3s
+}
+.ppg-gallery-grid a:hover:after{opacity:1}
+
+/* WHY CHOOSE */
+.ppg-why-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
+.ppg-why-image{height:330px;border-radius:18px;overflow:hidden}
+.ppg-why-image img{height:100%}
+.ppg-check-list{list-style:none;padding:0;margin:25px 0}
+.ppg-check-list li{margin:15px 0;font-size:14px;display:flex;gap:12px;align-items:center}
+.ppg-check-list li span{color:var(--orange);font-size:18px;font-weight:800}
+
+/* BLOG */
+.ppg-blog{background:#fff9f4}
+.ppg-blog-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:32px}
+.ppg-blog-card{
+ background:white;border-radius:12px;overflow:hidden;
+ box-shadow:0 5px 22px rgba(0,0,0,.06);transition:.3s
+}
+.ppg-blog-card:hover{transform:translateY(-6px)}
+.ppg-blog-img{height:190px;position:relative;overflow:hidden}
+.ppg-blog-img img{height:100%;transition:.4s}
+.ppg-blog-card:hover img{transform:scale(1.05)}
+.ppg-date{
+ position:absolute;top:12px;left:12px;background:var(--orange);
+ color:white;padding:9px 12px;border-radius:7px;text-align:center;
+ font-size:11px;font-weight:700
+}
+.ppg-date strong{display:block;font-size:21px}
+.ppg-blog-content{padding:20px}
+.ppg-blog-content h3{font-size:16px;line-height:1.4;margin:0 0 10px}
+.ppg-blog-content p{font-size:12px;color:#777;line-height:1.7}
+.ppg-read{font-size:12px;font-weight:800;color:var(--orange)!important}
+
+/* TESTIMONIALS */
+.ppg-testimonials{background:white}
+.ppg-testimonial-grid{display:grid;grid-template-columns:1fr 1.5fr;gap:35px;align-items:center}
+.ppg-review{
+ background:#fff8f2;padding:35px;border-radius:18px;
+ border:1px solid #ffeadb
+}
+.ppg-stars{color:#ff9c20;letter-spacing:3px;font-size:19px}
+.ppg-review blockquote{font-size:19px;line-height:1.7;margin:20px 0;color:#444}
+.ppg-reviewer{font-weight:800;font-size:13px}
+.ppg-reviewer small{display:block;font-weight:400;color:#888;margin-top:5px}
+
+/* FAQ */
+.ppg-faq{background:#f8f8f8}
+.ppg-faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
+.ppg-faq details{
+ background:white;margin-bottom:12px;padding:18px 20px;
+ border-radius:8px;border:1px solid #eee
+}
+.ppg-faq summary{font-size:14px;font-weight:700;cursor:pointer;list-style:none}
+.ppg-faq summary::-webkit-details-marker{display:none}
+.ppg-faq summary:after{content:'+';float:right;color:var(--orange);font-size:20px}
+.ppg-faq details[open] summary:after{content:'−'}
+.ppg-faq details p{font-size:13px;line-height:1.7;color:#777;margin:15px 0 0}
+
+/* CONTACT */
+.ppg-contact{background:#171717;color:white}
+.ppg-contact-grid{display:grid;grid-template-columns:.85fr 1.3fr;gap:55px;align-items:center}
+.ppg-contact .ppg-description{color:#bbb}
+.ppg-contact-info{margin-top:28px}
+.ppg-contact-info div{margin:17px 0;font-size:14px;color:#eee}
+.ppg-contact-info span{color:var(--orange);margin-right:10px}
+.ppg-form{background:white;color:#222;padding:30px;border-radius:15px}
+.ppg-form-row{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+.ppg-form input,.ppg-form textarea{
+ width:100%;padding:14px;border:1px solid #e5e5e5;
+ border-radius:6px;margin-bottom:15px;font:13px 'DM Sans',sans-serif;
+ background:#fff
+}
+.ppg-form textarea{height:130px;resize:vertical}
+.ppg-form button{cursor:pointer}
+
+/* FOOTER */
+.ppg-footer{background:#101010;color:white;padding:35px 0 20px}
+.ppg-footer-top{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
+.ppg-footer-links{display:flex;gap:22px;flex-wrap:wrap}
+.ppg-footer-links a{font-size:12px;color:#ddd}
+.ppg-footer-links a:hover{color:var(--orange)}
+.ppg-social{display:flex;gap:12px}
+.ppg-social a{
+ width:34px;height:34px;border:1px solid #444;border-radius:50%;
+ display:flex;align-items:center;justify-content:center;color:var(--orange);
+ font-weight:800;font-size:12px
+}
+.ppg-footer-bottom{border-top:1px solid #333;margin-top:25px;padding-top:18px;text-align:center;color:#aaa;font-size:11px}
+
+/* RESPONSIVE */
+@media(max-width:1050px){
+ .ppg-menu{gap:12px}
+ .ppg-menu a{font-size:11px}
+ .ppg-service-grid{grid-template-columns:repeat(3,1fr)}
+ .ppg-blog-grid{grid-template-columns:repeat(2,1fr)}
+ .ppg-about-grid{grid-template-columns:1fr 1.2fr}
+ .ppg-about-points{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);border:0;padding:0}
+}
+@media(max-width:700px){
+ .ppg-container{width:90%}
+ .ppg-nav{padding:16px 0;flex-wrap:wrap;justify-content:center}
+ .ppg-logo{justify-content:center}
+ .ppg-menu{width:100%;justify-content:center;gap:15px}
+ .ppg-header-right{justify-content:center;width:100%}
+ .ppg-hero{min-height:570px;background-position:62% center}
+ .ppg-hero:before{content:'';position:absolute;inset:0;background:rgba(255,248,242,.72)}
+ .ppg-hero-content{position:relative;width:100%;padding:65px 0}
+ .ppg-hero h1{font-size:48px}
+ .ppg-section{padding:52px 0}
+ .ppg-about-grid,.ppg-why-grid,.ppg-testimonial-grid,.ppg-faq-grid,.ppg-contact-grid{grid-template-columns:1fr}
+ .ppg-about-image,.ppg-why-image{height:260px}
+ .ppg-about-points{grid-template-columns:1fr 1fr}
+ .ppg-service-grid{grid-template-columns:repeat(2,1fr);gap:10px}
+ .ppg-service-card{padding:20px 8px}
+ .ppg-gallery-grid{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(4,150px)}
+ .ppg-gallery-grid a:first-child{grid-row:auto}
+ .ppg-blog-grid{grid-template-columns:1fr}
+ .ppg-blog-img{height:220px}
+ .ppg-form-row{grid-template-columns:1fr;gap:0}
+ .ppg-contact-grid{gap:30px}
+ .ppg-footer-top{justify-content:center;text-align:center}
+ .ppg-footer-links{justify-content:center}
+}
+</style>
+
+<!-- HEADER -->
+<header class="ppg-header">
+ <div class="ppg-container ppg-nav">
+  <a href="#ppg-home" class="ppg-logo">
+   <div class="ppg-logo-icon">◉</div>
+   <div class="ppg-logo-text">Product<br>Photography<small>BY GEORGE</small></div>
+  </a>
+  <nav class="ppg-menu">
+   <a href="#ppg-home">HOME</a>
+   <a href="#ppg-services">SERVICES</a>
+   <a href="#ppg-gallery">GALLERY</a>
+   <a href="#ppg-blog">BLOG</a>
+   <a href="#ppg-about">ABOUT</a>
+   <a href="#ppg-faq">FAQ</a>
+   <a href="#ppg-contact">CONTACT</a>
+  </nav>
+  <div class="ppg-header-right">
+   <a class="ppg-phone" href="tel:7057811961"><span>☎</span> 705-781-1961</a>
+   <a href="#ppg-contact" class="ppg-btn">Book a Session →</a>
+  </div>
+ </div>
+</header>
+
+<!-- HERO -->
+<section class="ppg-hero" id="ppg-home">
+ <div class="ppg-container">
+  <div class="ppg-hero-content">
+   <div class="ppg-label">Professional Product Photography</div>
+   <h1>Product<br>Photography <em>Perfectly</em></h1>
+   <h3>For E-commerce, Amazon & Advertising</h3>
+   <p>Stunning product photos that boost your brand, increase sales and tell your story. Make every product look its absolute best.</p>
+   <div class="ppg-hero-actions">
+    <a href="#ppg-gallery" class="ppg-btn">View Our Portfolio →</a>
+    <a href="#ppg-about" class="ppg-outline">Discover More</a>
+   </div>
+   <div class="ppg-trust">★ ★ ★ ★ ★ &nbsp; Trusted Product Photography Studio</div>
+  </div>
+ </div>
+ <div class="ppg-hero-shape"></div>
+</section>
+
+<!-- ABOUT -->
+<section class="ppg-section" id="ppg-about">
+ <div class="ppg-container ppg-about-grid">
+  <div class="ppg-about-image">
+   <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=85" alt="Professional photography camera setup">
+  </div>
+  <div>
+   <div class="ppg-label">About Our Studio</div>
+   <h2 class="ppg-heading">Professional Product Photography in <span style="color:#ff6900">Toronto & GTA</span></h2>
+   <p class="ppg-description">We specialize in high-quality product photography for e-commerce, Amazon and advertising. From jewellery to fashion, electronics to lifestyle products, we help your brand stand out with creative and professional visuals.</p>
+   <p class="ppg-description">Our goal is simple: capture every detail, highlight your product's best features and create images that make customers want to buy.</p>
+   <a href="#ppg-contact" class="ppg-btn">Learn More →</a>
+  </div>
+  <div class="ppg-about-points">
+   <div class="ppg-point"><span class="ppg-point-icon">◎</span>High-Quality Images</div>
+   <div class="ppg-point"><span class="ppg-point-icon">ϟ</span>Fast Turnaround</div>
+   <div class="ppg-point"><span class="ppg-point-icon">◇</span>Competitive Pricing</div>
+   <div class="ppg-point"><span class="ppg-point-icon">✦</span>Expertise & Creativity</div>
+   <div class="ppg-point"><span class="ppg-point-icon">♡</span>Personalized Service</div>
+  </div>
+ </div>
+</section>
+
+<!-- SERVICES -->
+<section class="ppg-section ppg-services" id="ppg-services">
+ <div class="ppg-container">
+  <div class="ppg-center">
+   <div class="ppg-label">What We Do</div>
+   <h2 class="ppg-heading">Product Photography Services</h2>
+   <p class="ppg-description">From concept to completion, we create stunning visuals tailored to your business needs.</p>
+  </div>
+  <div class="ppg-service-grid">
+   <div class="ppg-service-card"><div class="ppg-service-icon">▣</div><h3>E-commerce Photography</h3><p>Clean, detailed product images that showcase your products beautifully.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">◇</div><h3>Jewellery Photography</h3><p>Highlight the sparkle and beauty in every detail.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">♧</div><h3>Cosmetics & Beauty</h3><p>Bring out the elegance and appeal of your beauty products.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">♧</div><h3>Fashion Photography</h3><p>Create stylish and engaging product images.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">♨</div><h3>Food Photography</h3><p>Make your food look delicious and irresistible.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">♛</div><h3>Premium Photography</h3><p>Professional visuals for luxury and high-end brands.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- GALLERY -->
+<section class="ppg-section ppg-gallery" id="ppg-gallery">
+ <div class="ppg-container">
+  <div class="ppg-center">
+   <div class="ppg-label">Our Gallery</div>
+   <h2 class="ppg-heading">Explore Our Work</h2>
+   <p style="color:#ccc;font-size:14px">A collection of our product photography showcasing quality, creativity and attention to detail.</p>
+  </div>
+  <div class="ppg-gallery-grid">
+   <a href="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85" alt="Luxury perfume product photography"></a>
+   <a href="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700&q=85" alt="Luxury watch photography"></a>
+   <a href="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=85" alt="Fashion shoe photography"></a>
+   <a href="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85" alt="Cosmetics photography"></a>
+   <a href="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700&q=85" alt="Camera photography"></a>
+   <a href="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700&q=85" alt="Jewellery photography"></a>
+   <a href="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=700&q=85" alt="Sunglasses photography"></a>
+   <a href="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700&q=85" alt="Food photography"></a>
+  </div>
+  <div class="ppg-center" style="margin-top:30px">
+   <a href="#ppg-contact" class="ppg-btn">View More Gallery →</a>
+  </div>
+ </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="ppg-section">
+ <div class="ppg-container ppg-why-grid">
+  <div>
+   <div class="ppg-label">Why Choose Us</div>
+   <h2 class="ppg-heading">Reasons to Work With Us</h2>
+   <p class="ppg-description">We combine technical expertise with creative vision to deliver outstanding product photography that elevates your brand and helps your business grow.</p>
+   <ul class="ppg-check-list">
+    <li><span>✓</span> Professional & Reliable Team</li>
+    <li><span>✓</span> High-Quality Product Images</li>
+    <li><span>✓</span> Fast Turnaround Time</li>
+    <li><span>✓</span> Competitive Pricing</li>
+    <li><span>✓</span> Dedicated Customer Support</li>
+   </ul>
+   <a href="#ppg-contact" class="ppg-btn">Let's Work Together →</a>
+  </div>
+  <div class="ppg-why-image">
+   <img src="https://images.unsplash.com/photo-1495707902641-75cac588d2e9?w=1000&q=85" alt="Professional camera and photography equipment">
+  </div>
+ </div>
+</section>
+
+<!-- BLOG -->
+<section class="ppg-section ppg-blog" id="ppg-blog">
+ <div class="ppg-container">
+  <div class="ppg-center">
+   <div class="ppg-label">Our Blog</div>
+   <h2 class="ppg-heading">Photography Tips & Insights</h2>
+   <p class="ppg-description">Expert tips, photography guides and industry insights to help your brand grow.</p>
+  </div>
+  <div class="ppg-blog-grid">
+   <article class="ppg-blog-card">
+    <div class="ppg-blog-img">
+     <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700&q=85" alt="Product photography camera">
+     <div class="ppg-date"><strong>15</strong>NOV</div>
+    </div>
+    <div class="ppg-blog-content">
+     <h3>How to Take Stunning Product Photos for E-commerce</h3>
+     <p>Discover practical ways to create beautiful product images that attract customers and build brand trust.</p>
+     <a href="#ppg-contact" class="ppg-read">Read More →</a>
+    </div>
+   </article>
+   <article class="ppg-blog-card">
+    <div class="ppg-blog-img">
+     <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&q=85" alt="Professional studio photography">
+     <div class="ppg-date"><strong>10</strong>NOV</div>
+    </div>
+    <div class="ppg-blog-content">
+     <h3>Top 5 Photography Lighting Tips for Perfect Shots</h3>
+     <p>Learn how lighting, shadows and reflections can transform your product photography.</p>
+     <a href="#ppg-contact" class="ppg-read">Read More →</a>
+    </div>
+   </article>
+   <article class="ppg-blog-card">
+    <div class="ppg-blog-img">
+     <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85" alt="Beauty product photography trends">
+     <div class="ppg-date"><strong>05</strong>NOV</div>
+    </div>
+    <div class="ppg-blog-content">
+     <h3>Product Photography Trends for Modern Brands</h3>
+     <p>Explore creative styling and visual trends that make product images stand out online.</p>
+     <a href="#ppg-contact" class="ppg-read">Read More →</a>
+    </div>
+   </article>
+   <article class="ppg-blog-card">
+    <div class="ppg-blog-img">
+     <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=85" alt="Product photography mistakes">
+     <div class="ppg-date"><strong>28</strong>OCT</div>
+    </div>
+    <div class="ppg-blog-content">
+     <h3>Common Mistakes in Product Photography</h3>
+     <p>Avoid common image-quality issues and learn how to present products professionally.</p>
+     <a href="#ppg-contact" class="ppg-read">Read More →</a>
+    </div>
+   </article>
+  </div>
+  <div class="ppg-center" style="margin-top:35px">
+   <a href="#ppg-contact" class="ppg-btn">View All Blog Posts →</a>
+  </div>
+ </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="ppg-section ppg-testimonials">
+ <div class="ppg-container ppg-testimonial-grid">
+  <div>
+   <div class="ppg-label">Testimonials</div>
+   <h2 class="ppg-heading">What Our Clients Say</h2>
+   <p class="ppg-description">We love helping businesses present their products with confidence and creativity.</p>
+  </div>
+  <div class="ppg-review">
+   <div class="ppg-stars">★★★★★</div>
+   <blockquote>"Amazing quality and super professional! Our product images look stunning and have helped us present our brand beautifully."</blockquote>
+   <div class="ppg-reviewer">Happy Client <small>Toronto, Ontario</small></div>
+  </div>
+ </div>
+</section>
+
+<!-- FAQ -->
+<section class="ppg-section ppg-faq" id="ppg-faq">
+ <div class="ppg-container ppg-faq-grid">
+  <div>
+   <div class="ppg-label">Have Questions?</div>
+   <h2 class="ppg-heading">Frequently Asked Questions</h2>
+   <p class="ppg-description">Find answers to common questions about our product photography services.</p>
+   <a href="#ppg-contact" class="ppg-btn">Ask Us a Question →</a>
+  </div>
+  <div>
+   <details><summary>What types of products do you photograph?</summary><p>We photograph a wide range of products, including cosmetics, jewellery, fashion accessories, electronics, food, home goods and e-commerce products.</p></details>
+   <details><summary>How long does a product photoshoot take?</summary><p>The time required depends on the number of products, styling requirements and complexity of the project. Contact us to discuss your requirements.</p></details>
+   <details><summary>Do you provide post-processing and editing?</summary><p>Yes, professional image editing and retouching can be discussed according to your project requirements.</p></details>
+   <details><summary>What is your pricing?</summary><p>Pricing depends on the product type, number of images, styling and project requirements. Contact us for a personalized quote.</p></details>
+   <details><summary>Can I send my products to your studio?</summary><p>Get in touch with us to discuss product delivery, shipping and photography arrangements.</p></details>
+  </div>
+ </div>
+</section>
+
+<!-- CONTACT -->
+<section class="ppg-section ppg-contact" id="ppg-contact">
+ <div class="ppg-container ppg-contact-grid">
+  <div>
+   <div class="ppg-label">Contact Us</div>
+   <h2 class="ppg-heading">Let's Work Together</h2>
+   <p class="ppg-description">Have a project in mind? Get in touch with us today. Let's create beautiful images for your products.</p>
+   <div class="ppg-contact-info">
+    <div><span>☎</span><a href="tel:7057811961">705-781-1961</a></div>
+    <div><span>✉</span><a href="mailto:info@productphotography.ca">info@productphotography.ca</a></div>
+    <div><span>⌖</span>Toronto, Ontario, Canada</div>
+   </div>
+  </div>
+  <form class="ppg-form" action="mailto:info@productphotography.ca" method="post" enctype="text/plain">
+   <h3 style="margin:0 0 20px;font-size:21px">Request a Free Quote</h3>
+   <div class="ppg-form-row">
+    <input type="text" name="First Name" placeholder="First Name *" required>
+    <input type="text" name="Last Name" placeholder="Last Name *" required>
+   </div>
+   <div class="ppg-form-row">
+    <input type="email" name="Email" placeholder="Email Address *" required>
+    <input type="tel" name="Phone" placeholder="Phone Number">
+   </div>
+   <input type="text" name="Subject" placeholder="Project / Product Type">
+   <textarea name="Message" placeholder="Tell us about your photography requirements..." required></textarea>
+   <button type="submit" class="ppg-btn">Send Message →</button>
+   <p style="font-size:10px;color:#999;margin-top:15px">Please provide your project details and we will get back to you.</p>
+  </form>
+ </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ppg-footer">
+ <div class="ppg-container">
+  <div class="ppg-footer-top">
+   <a href="#ppg-home" class="ppg-logo" style="color:white">
+    <div class="ppg-logo-icon">◉</div>
+    <div class="ppg-logo-text">Product<br>Photography<small>BY GEORGE</small></div>
+   </a>
+   <div class="ppg-footer-links">
+    <a href="#ppg-home">Home</a>
+    <a href="#ppg-about">About</a>
+    <a href="#ppg-services">Services</a>
+    <a href="#ppg-gallery">Gallery</a>
+    <a href="#ppg-blog">Blog</a>
+    <a href="#ppg-faq">FAQ</a>
+    <a href="#ppg-contact">Contact</a>
+   </div>
+   <div class="ppg-social">
+    <a href="#" aria-label="Facebook">f</a>
+    <a href="#" aria-label="Instagram">◎</a>
+    <a href="#" aria-label="YouTube">▶</a>
+    <a href="#" aria-label="LinkedIn">in</a>
+   </div>
+  </div>
+  <div class="ppg-footer-bottom">
+   © 2026 Product Photography by George. All Rights Reserved.
+  </div>
+ </div>
+</footer>
+
+</div>
