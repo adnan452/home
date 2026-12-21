@@ -274,7 +274,7 @@
 .ppg-header-right{gap:20px}
 .ppg-phone{font-size:12px;color:#34312d}
 /* hero */
-.ppg-hero{min-height:690px;background-image:linear-gradient(90deg,rgba(22,21,19,.91) 0%,rgba(22,21,19,.75) 42%,rgba(22,21,19,.12) 100%),url('https://images.unsplash.com/photo-1594035910387-fea47794261f?w=2000&q=90');background-position:center;background-size:cover;color:#fff}
+.ppg-hero{min-height:690px;background-image:linear-gradient(90deg,rgba(22,21,19,.91) 0%,rgba(22,21,19,.75) 42%,rgba(22,21,19,.12) 100%),url('product-photo-canada-assets/hero-guess-perfume.webp');background-position:center;background-size:cover;color:#fff}
 .ppg-hero-content{width:57%;max-width:720px;padding:105px 0 115px}
 .ppg-hero .ppg-label{color:#e6a17f}
 .ppg-hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(54px,7vw,92px);font-weight:500;letter-spacing:-2px;line-height:.99;margin:22px 0}
@@ -366,6 +366,23 @@
 .ppg-site .ppg-logo img{display:block;width:158px;height:70px;max-width:100%;object-fit:contain;object-position:left center}
 .ppg-site .ppg-footer-logo img{width:170px;height:76px;object-position:left center}
 @media(max-width:700px){.ppg-site .ppg-logo img{width:142px;height:60px}.ppg-site .ppg-footer-logo img{width:155px;height:68px}}
+
+/* SERVICE CARDS WITH PORTFOLIO PHOTOGRAPHY */
+.ppg-site .ppg-service-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;background:transparent;border:0;margin-top:52px}
+.ppg-site .ppg-service-card{padding:0;background:#fff;border:1px solid #e8e0d7;min-height:0;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s,border-color .3s}
+.ppg-site .ppg-service-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(42,31,22,.11);border-color:#c58a6e}
+.ppg-site .ppg-service-image{display:block;height:220px;overflow:hidden;background:#eee8e1}
+.ppg-site .ppg-service-image img{width:100%;height:100%;object-fit:cover;object-position:center;transition:transform .55s}
+.ppg-site .ppg-service-card:hover .ppg-service-image img{transform:scale(1.055)}
+.ppg-site .ppg-service-content{padding:24px 25px 26px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
+.ppg-site .ppg-service-content h3{font-family:'Playfair Display',Georgia,serif;font-size:22px;line-height:1.25;color:#29251f;margin:0 0 11px}
+.ppg-site .ppg-service-content p{font-size:12px;line-height:1.85;color:#77716a;margin:0 0 20px}
+.ppg-site .ppg-service-read{margin-top:auto;display:inline-flex;align-items:center;gap:10px;color:#b96843!important;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;border-bottom:1px solid #d8b7a5;padding-bottom:5px}
+.ppg-site .ppg-service-read span{font-size:16px;transition:transform .2s}
+.ppg-site .ppg-service-read:hover span{transform:translateX(4px)}
+@media(max-width:1050px){.ppg-site .ppg-service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.ppg-site .ppg-service-image{height:205px}}
+@media(max-width:600px){.ppg-site .ppg-service-grid{grid-template-columns:1fr;gap:18px}.ppg-site .ppg-service-image{height:230px}.ppg-site .ppg-service-content{padding:21px}}
+
 </style>
 
 <!-- HEADER -->
@@ -441,15 +458,42 @@
    <p class="ppg-description">Commercial product photography for businesses, manufacturers, retailers and e-commerce brands throughout Toronto and the Greater Toronto Area.</p>
   </div>
   <div class="ppg-service-grid">
-   <div class="ppg-service-card"><div class="ppg-service-icon">▣</div><h3>Product Photography</h3><p>Clean, detailed images for websites, catalogues, Amazon, Shopify and online listings.</p></div>
-   <div class="ppg-service-card"><div class="ppg-service-icon">◇</div><h3>Jewellery Photography</h3><p>Detailed images of diamonds, gemstones, watches and fine jewellery.</p></div>
-   <div class="ppg-service-card"><div class="ppg-service-icon">♧</div><h3>Cosmetics &amp; Beauty</h3><p>Photography for skincare, makeup, perfumes and beauty products.</p></div>
-   <div class="ppg-service-card"><div class="ppg-service-icon">♧</div><h3>Fashion &amp; Accessories</h3><p>Studio, model, flat-lay and lifestyle photography for apparel and accessories.</p></div>
-   <div class="ppg-service-card"><div class="ppg-service-icon">♨</div><h3>Food Photography</h3><p>Styled food and beverage images for menus, packaging and advertising.</p></div>
-   <div class="ppg-service-card"><div class="ppg-service-icon">♛</div><h3>Furniture Photography</h3><p>Catalogue and lifestyle images for furniture, home décor and interiors.</p></div>
-    <div class="ppg-service-card"><div class="ppg-service-icon">◈</div><h3>Glass Photography</h3><p>Controlled lighting for transparent products, bottles and glassware.</p></div>
-    <div class="ppg-service-card"><div class="ppg-service-icon">✧</div><h3>Metal Photography</h3><p>Reflective metal products photographed to show texture and detail.</p></div>
-    <div class="ppg-service-card"><div class="ppg-service-icon">⚙</div><h3>Industrial Photography</h3><p>Machinery, equipment, components and industrial products.</p></div>
+   <article class="ppg-service-card">
+    <a class="ppg-service-image" href="https://www.productphotocanada.com/portfolio" target="_blank" rel="noopener"><img src="product-photo-canada-assets/hero-guess-perfume.webp" alt="Product photography" loading="lazy"></a>
+    <div class="ppg-service-content"><h3>Product Photography</h3><p>Clean, detailed product images for websites, catalogues, Amazon, Shopify and online stores.</p><a class="ppg-service-read" href="https://www.productphotocanada.com/portfolio" target="_blank" rel="noopener">Read More <span>→</span></a></div>
+   </article>
+   <article class="ppg-service-card">
+    <a class="ppg-service-image" href="https://www.productphotocanada.com/jewellery" target="_blank" rel="noopener"><img src="https://image13.photobiz.com/10309/37_20261108191118_9370579_xlarge.jpg" alt="Jewellery photography" loading="lazy"></a>
+    <div class="ppg-service-content"><h3>Jewellery Photography</h3><p>Carefully lit photography of diamonds, gemstones, watches and fine jewellery.</p><a class="ppg-service-read" href="https://www.productphotocanada.com/jewellery" target="_blank" rel="noopener">Read More <span>→</span></a></div>
+   </article>
+   <article class="ppg-service-card">
+    <a class="ppg-service-image" href="https://www.productphotocanada.com/cosmetics" target="_blank" rel="noopener"><img src="product-photo-canada-assets/cosmetics-mame-naturals.webp" alt="Cosmetics and beauty photography" loading="lazy"></a>
+    <div class="ppg-service-content"><h3>Cosmetics &amp; Beauty</h3><p>Polished images for skincare, makeup, fragrances and beauty product brands.</p><a class="ppg-service-read" href="https://www.productphotocanada.com/cosmetics" target="_blank" rel="noopener">Read More <span>→</span></a></div>
+   </article>
+   <article class="ppg-service-card">
+    <a class="ppg-service-image" href="https://www.productphotocanada.com/fashion-accessories" target="_blank" rel="noopener"><img src="https://image5.photobiz.com/8905/37_20250826164401_8708246_large.jpg" alt="Fashion and accessories photography" loading="lazy"></a>
+    <div class="ppg-service-content"><h3>Fashion &amp; Accessories</h3><p>Studio, model, flat-lay and lifestyle photography for apparel and accessories.</p><a class="ppg-service-read" href="https://www.productphotocanada.com/fashion-accessories" target="_blank" rel="noopener">Read More <span>→</span></a></div>
+   </article>
+   <article class="ppg-service-card">
+    <a class="ppg-service-image" href="https://www.productphotocanada.com/food" target="_blank" rel="noopener"><img src="product-photo-canada-assets/food-balsamic-products.webp" alt="Food photography" loading="lazy"></a>
+    <div class="ppg-service-content"><h3>Food Photography</h3><p>Appetising product and beverage images for menus, packaging and advertising.</p><a class="ppg-service-read" href="https://www.productphotocanada.com/food" target="_blank" rel="noopener">Read More <span>→</span></a></div>
+   </article>
+   <article class="ppg-service-card">
+    <a class="ppg-service-image" href="https://www.productphotocanada.com/furniture" target="_blank" rel="noopener"><img src="https://image14.photobiz.com/10152/37_20250322205632_8462662_xlarge.jpg" alt="Furniture photography" loading="lazy"></a>
+    <div class="ppg-service-content"><h3>Furniture Photography</h3><p>Catalogue and lifestyle images for furniture, home décor and interiors.</p><a class="ppg-service-read" href="https://www.productphotocanada.com/furniture" target="_blank" rel="noopener">Read More <span>→</span></a></div>
+   </article>
+   <article class="ppg-service-card">
+    <a class="ppg-service-image" href="https://www.productphotocanada.com/glass-products" target="_blank" rel="noopener"><img src="https://image11.photobiz.com/8586/37_20230302141729_7289733_xlarge.jpg" alt="Glass product photography" loading="lazy"></a>
+    <div class="ppg-service-content"><h3>Glass Photography</h3><p>Controlled lighting that reveals clarity, shape and detail in glass products.</p><a class="ppg-service-read" href="https://www.productphotocanada.com/glass-products" target="_blank" rel="noopener">Read More <span>→</span></a></div>
+   </article>
+   <article class="ppg-service-card">
+    <a class="ppg-service-image" href="https://www.productphotocanada.com/metal" target="_blank" rel="noopener"><img src="https://image6.photobiz.com/8933/37_20251007193636_8782187_xlarge.jpg" alt="Metal product photography" loading="lazy"></a>
+    <div class="ppg-service-content"><h3>Metal Photography</h3><p>Professional lighting for reflective metal surfaces, textures and finishes.</p><a class="ppg-service-read" href="https://www.productphotocanada.com/metal" target="_blank" rel="noopener">Read More <span>→</span></a></div>
+   </article>
+   <article class="ppg-service-card">
+    <a class="ppg-service-image" href="https://www.productphotocanada.com/portfolio" target="_blank" rel="noopener"><img src="https://image7.photobiz.com/8912/37_20260922150120_9299006_xlarge.jpg" alt="Industrial product photography" loading="lazy"></a>
+    <div class="ppg-service-content"><h3>Industrial Photography</h3><p>Detailed photography of machinery, equipment, components and industrial products.</p><a class="ppg-service-read" href="https://www.productphotocanada.com/portfolio" target="_blank" rel="noopener">Read More <span>→</span></a></div>
+   </article>
   </div>
  </div>
 </section>
@@ -660,4 +704,4 @@
 </footer>
 
 </div>
-<!-- IMAGE NOTE: Replace the current temporary demo photography URLs with George’s approved original portfolio images before publishing. -->
+<!-- User-supplied original images are stored in product-photo-canada-assets/. Keep this folder beside index.html. -->
