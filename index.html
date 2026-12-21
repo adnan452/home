@@ -209,6 +209,169 @@
 }
 .ppg-footer-bottom{border-top:1px solid #333;margin-top:25px;padding-top:18px;text-align:center;color:#aaa;font-size:11px}
 
+  
+.ppg-footer {
+  background: #11100f;
+  color: #fff;
+  padding: 75px 6% 0;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.ppg-footer-container {
+  max-width: 1250px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.3fr 1.2fr;
+  gap: 45px;
+  padding-bottom: 55px;
+}
+
+.ppg-footer-logo {
+  display: inline-flex;
+  background: #fff;
+  padding: 12px 16px;
+  border-radius: 5px;
+  margin-bottom: 22px;
+}
+
+.ppg-footer-logo img {
+  width: 175px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.ppg-footer-brand p {
+  color: #aaa39d;
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.ppg-footer-email {
+  color: #c77d61;
+  font-size: 14px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.ppg-footer h3 {
+  color: #fff;
+  font-family: 'Playfair Display', serif;
+  font-size: 21px;
+  font-weight: 500;
+  margin: 12px 0 25px;
+}
+
+.ppg-footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.ppg-footer-links li {
+  margin-bottom: 13px;
+}
+
+.ppg-footer-links a,
+.ppg-footer-contact a {
+  color: #aaa39d;
+  text-decoration: none;
+  font-size: 14px;
+  transition: .3s ease;
+}
+
+.ppg-footer-links a:hover,
+.ppg-footer-contact a:hover {
+  color: #c77d61;
+  padding-left: 4px;
+}
+
+.ppg-footer-contact p {
+  color: #aaa39d;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 17px;
+  overflow-wrap: anywhere;
+}
+
+.ppg-footer-contact p span {
+  display: block;
+  color: #c77d61;
+  font-size: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 3px;
+}
+
+.ppg-footer-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  background: #bd765b;
+  color: #fff !important;
+  padding: 13px 20px;
+  border-radius: 3px;
+  margin-top: 12px;
+  font-size: 13px !important;
+  transition: .3s ease;
+}
+
+.ppg-footer-btn:hover {
+  background: #fff;
+  color: #111 !important;
+  padding-left: 20px !important;
+}
+
+.ppg-footer-bottom {
+  max-width: 1250px;
+  margin: auto;
+  border-top: 1px solid #373330;
+  padding: 22px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.ppg-footer-bottom p {
+  color: #88817b;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .ppg-footer-container {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .ppg-footer {
+    padding: 50px 22px 0;
+  }
+
+  .ppg-footer-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+    padding-bottom: 35px;
+  }
+
+  .ppg-footer-logo img {
+    width: 155px;
+  }
+
+  .ppg-footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    line-height: 1.8;
+  }
+}
+
+
 /* RESPONSIVE */
 @media(max-width:1050px){
  .ppg-menu{gap:12px}
@@ -678,33 +841,87 @@ I always deliver products ready for use.  I take full responsibility for the bes
 </section>
 
 <!-- FOOTER -->
+
 <footer class="ppg-footer">
- <div class="ppg-container">
-  <div class="ppg-footer-top">
-   <a href="#ppg-home" class="ppg-logo ppg-footer-logo" aria-label="Product Photography by George - Home">
-    <img src="https://image13.photobiz.com/10309/37_20240510144653_7958659_large.png" alt="Product Photography by George logo">
-   </a>
-   <div class="ppg-footer-links">
-    <a href="#ppg-home">Home</a>
-    <a href="#ppg-about">About</a>
-    <a href="#ppg-services">Services</a>
-    <a href="#ppg-gallery">Gallery</a>
-    <a href="#ppg-blog">Blog</a>
-    <a href="#ppg-faq">FAQ</a>
-    <a href="#ppg-contact">Contact</a>
-   </div>
-   <div class="ppg-social">
-    <a href="#" aria-label="Facebook">f</a>
-    <a href="#" aria-label="Instagram">◎</a>
-    <a href="#" aria-label="YouTube">▶</a>
-    <a href="#" aria-label="LinkedIn">in</a>
-   </div>
+  <div class="ppg-footer-container">
+
+    <!-- Brand -->
+    <div class="ppg-footer-brand">
+      <a href="#" class="ppg-footer-logo">
+        <img src="https://image8.photobiz.com/2844/37_20160525111539_2969037_large.png"
+             alt="Product Photography by George">
+      </a>
+
+      <p>
+        Professional product photography for e-commerce,
+        advertising, catalogues and growing brands across
+        Toronto and the GTA.
+      </p>
+
+      <a href="mailto:george@photographybygeorge.ca"
+         class="ppg-footer-email">
+        george@photographybygeorge.ca
+      </a>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="ppg-footer-links">
+      <h3>Quick Links</h3>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About George</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#gallery">Portfolio</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Services -->
+    <div class="ppg-footer-links">
+      <h3>Our Services</h3>
+      <ul>
+        <li><a href="#services">Product Photography</a></li>
+        <li><a href="#services">Jewellery Photography</a></li>
+        <li><a href="#services">Cosmetics Photography</a></li>
+        <li><a href="#services">Fashion Photography</a></li>
+        <li><a href="#services">Food Photography</a></li>
+        <li><a href="#services">Furniture Photography</a></li>
+        <li><a href="#services">Industrial Photography</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="ppg-footer-contact">
+      <h3>Get In Touch</h3>
+
+      <p><span>Phone</span>
+        <a href="tel:9057811941">905-781-1941</a>
+      </p>
+
+      <p><span>Email</span>
+        <a href="mailto:george@photographybygeorge.ca">
+          george@photographybygeorge.ca
+        </a>
+      </p>
+
+      <p><span>Location</span> Toronto & GTA, Canada</p>
+
+      <a href="#contact" class="ppg-footer-btn">
+        Discuss Your Project <span>→</span>
+      </a>
+    </div>
+
   </div>
+
+  <!-- Bottom Footer -->
   <div class="ppg-footer-bottom">
-   © 2026 Product Photography by George. All Rights Reserved. · Toronto &amp; GTA
+    <p>© 2026 Product Photography by George. All Rights Reserved.</p>
+    <p>Professional Product Photography · Toronto & GTA</p>
   </div>
- </div>
 </footer>
+
 
 </div>
 <!-- User-supplied original images are stored in product-photo-canada-assets/. Keep this folder beside index.html. -->
