@@ -55,6 +55,8 @@
 .ppg-logo-text{font-size:19px;line-height:1.05;font-weight:800}
 .ppg-logo-text small{display:block;color:var(--orange);font-size:10px;letter-spacing:4px;margin-top:5px}
 .ppg-menu{display:flex;gap:23px;align-items:center;flex-wrap:wrap}
+.ppg-menu-toggle{display:none;border:0;background:transparent;font-size:26px;cursor:pointer;color:#171717}
+.ppg-menu.is-open{display:flex}
 .ppg-menu a{font-size:12px;font-weight:700;transition:.2s}
 .ppg-menu a:hover{color:var(--orange)}
 .ppg-header-right{display:flex;align-items:center;gap:15px}
@@ -217,6 +219,13 @@
  .ppg-about-points{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);border:0;padding:0}
 }
 @media(max-width:700px){
+  .ppg-menu-toggle{display:block}
+  .ppg-nav{position:relative}
+  .ppg-menu{display:none;flex-direction:column;align-items:flex-start;width:100%;padding:12px 0}
+  .ppg-menu.is-open{display:flex}
+  .ppg-menu a{font-size:13px}
+  .ppg-header-right{width:auto}
+  .ppg-nav{justify-content:space-between}
  .ppg-container{width:90%}
  .ppg-nav{padding:16px 0;flex-wrap:wrap;justify-content:center}
  .ppg-logo{justify-content:center}
@@ -260,7 +269,7 @@
    <a href="#ppg-contact">CONTACT</a>
   </nav>
   <div class="ppg-header-right">
-   <a class="ppg-phone" href="tel:7057811961"><span>☎</span> 705-781-1961</a>
+   <a class="ppg-phone" href="tel:+19057811941"><span>☎</span> 905-781-1941</a>
    <a href="#ppg-contact" class="ppg-btn">Book a Session →</a>
   </div>
  </div>
@@ -270,15 +279,15 @@
 <section class="ppg-hero" id="ppg-home">
  <div class="ppg-container">
   <div class="ppg-hero-content">
-   <div class="ppg-label">Professional Product Photography</div>
-   <h1>Product<br>Photography <em>Perfectly</em></h1>
-   <h3>For E-commerce, Amazon & Advertising</h3>
-   <p>Stunning product photos that boost your brand, increase sales and tell your story. Make every product look its absolute best.</p>
+   <div class="ppg-label">Product Photographer in Toronto &amp; GTA</div>
+   <h1>Product<br>Photography <em>That Sells</em></h1>
+   <h3>Professional Photography for E-commerce, Amazon &amp; Advertising</h3>
+   <p>Professional product photography for e-commerce, Amazon, Shopify, websites, catalogues and advertising. Every image is created with careful attention to detail, accurate colours and textures, and clean presentation.</p>
    <div class="ppg-hero-actions">
     <a href="#ppg-gallery" class="ppg-btn">View Our Portfolio →</a>
     <a href="#ppg-about" class="ppg-outline">Discover More</a>
    </div>
-   <div class="ppg-trust">★ ★ ★ ★ ★ &nbsp; Trusted Product Photography Studio</div>
+   <div class="ppg-trust"><strong>George Macinski</strong> &nbsp; Certified Master Photographer · Greater Toronto Area</div>
   </div>
  </div>
  <div class="ppg-hero-shape"></div>
@@ -291,18 +300,18 @@
    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=85" alt="Professional photography camera setup">
   </div>
   <div>
-   <div class="ppg-label">About Our Studio</div>
-   <h2 class="ppg-heading">Professional Product Photography in <span style="color:#ff6900">Toronto & GTA</span></h2>
-   <p class="ppg-description">We specialize in high-quality product photography for e-commerce, Amazon and advertising. From jewellery to fashion, electronics to lifestyle products, we help your brand stand out with creative and professional visuals.</p>
-   <p class="ppg-description">Our goal is simple: capture every detail, highlight your product's best features and create images that make customers want to buy.</p>
+   <div class="ppg-label">Meet Your Photographer</div>
+   <h2 class="ppg-heading">George Macinski — <span style="color:#ff6900">Certified Master Photographer</span></h2>
+   <p class="ppg-description">George Macinski is a professional product photographer based in the Greater Toronto Area and founder of ProductPhotoCanada.ca. He works with manufacturers, importers, wholesalers, retailers and e-commerce brands to create clear, detailed images that show true materials, textures and packaging.</p>
+   <p class="ppg-description">Images are carefully retouched by hand in Photoshop and Lightroom—not automated AI—to maintain accurate colour, clean edges and authentic product details. Mobile studio services are available across Toronto and the GTA.</p>
    <a href="#ppg-contact" class="ppg-btn">Learn More →</a>
   </div>
   <div class="ppg-about-points">
-   <div class="ppg-point"><span class="ppg-point-icon">◎</span>High-Quality Images</div>
-   <div class="ppg-point"><span class="ppg-point-icon">ϟ</span>Fast Turnaround</div>
-   <div class="ppg-point"><span class="ppg-point-icon">◇</span>Competitive Pricing</div>
-   <div class="ppg-point"><span class="ppg-point-icon">✦</span>Expertise & Creativity</div>
-   <div class="ppg-point"><span class="ppg-point-icon">♡</span>Personalized Service</div>
+   <div class="ppg-point"><span class="ppg-point-icon">◎</span>Certified Master Photographer</div>
+   <div class="ppg-point"><span class="ppg-point-icon">ϟ</span>Hand Retouching</div>
+   <div class="ppg-point"><span class="ppg-point-icon">◇</span>Accurate Colour &amp; Detail</div>
+   <div class="ppg-point"><span class="ppg-point-icon">✦</span>Commercial Experience</div>
+   <div class="ppg-point"><span class="ppg-point-icon">♡</span>Mobile Studio Available</div>
   </div>
  </div>
 </section>
@@ -311,17 +320,20 @@
 <section class="ppg-section ppg-services" id="ppg-services">
  <div class="ppg-container">
   <div class="ppg-center">
-   <div class="ppg-label">What We Do</div>
-   <h2 class="ppg-heading">Product Photography Services</h2>
-   <p class="ppg-description">From concept to completion, we create stunning visuals tailored to your business needs.</p>
+   <div class="ppg-label">Professional Photography Services</div>
+   <h2 class="ppg-heading">Photography for Products of Every Kind</h2>
+   <p class="ppg-description">Commercial product photography for businesses, manufacturers, retailers and e-commerce brands throughout Toronto and the Greater Toronto Area.</p>
   </div>
   <div class="ppg-service-grid">
-   <div class="ppg-service-card"><div class="ppg-service-icon">▣</div><h3>E-commerce Photography</h3><p>Clean, detailed product images that showcase your products beautifully.</p></div>
-   <div class="ppg-service-card"><div class="ppg-service-icon">◇</div><h3>Jewellery Photography</h3><p>Highlight the sparkle and beauty in every detail.</p></div>
-   <div class="ppg-service-card"><div class="ppg-service-icon">♧</div><h3>Cosmetics & Beauty</h3><p>Bring out the elegance and appeal of your beauty products.</p></div>
-   <div class="ppg-service-card"><div class="ppg-service-icon">♧</div><h3>Fashion Photography</h3><p>Create stylish and engaging product images.</p></div>
-   <div class="ppg-service-card"><div class="ppg-service-icon">♨</div><h3>Food Photography</h3><p>Make your food look delicious and irresistible.</p></div>
-   <div class="ppg-service-card"><div class="ppg-service-icon">♛</div><h3>Premium Photography</h3><p>Professional visuals for luxury and high-end brands.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">▣</div><h3>Product Photography</h3><p>Clean, detailed images for websites, catalogues, Amazon, Shopify and online listings.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">◇</div><h3>Jewellery Photography</h3><p>Detailed images of diamonds, gemstones, watches and fine jewellery.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">♧</div><h3>Cosmetics &amp; Beauty</h3><p>Photography for skincare, makeup, perfumes and beauty products.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">♧</div><h3>Fashion &amp; Accessories</h3><p>Studio, model, flat-lay and lifestyle photography for apparel and accessories.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">♨</div><h3>Food Photography</h3><p>Styled food and beverage images for menus, packaging and advertising.</p></div>
+   <div class="ppg-service-card"><div class="ppg-service-icon">♛</div><h3>Furniture Photography</h3><p>Catalogue and lifestyle images for furniture, home décor and interiors.</p></div>
+    <div class="ppg-service-card"><div class="ppg-service-icon">◈</div><h3>Glass Photography</h3><p>Controlled lighting for transparent products, bottles and glassware.</p></div>
+    <div class="ppg-service-card"><div class="ppg-service-icon">✧</div><h3>Metal Photography</h3><p>Reflective metal products photographed to show texture and detail.</p></div>
+    <div class="ppg-service-card"><div class="ppg-service-icon">⚙</div><h3>Industrial Photography</h3><p>Machinery, equipment, components and industrial products.</p></div>
   </div>
  </div>
 </section>
@@ -331,21 +343,21 @@
  <div class="ppg-container">
   <div class="ppg-center">
    <div class="ppg-label">Our Gallery</div>
-   <h2 class="ppg-heading">Explore Our Work</h2>
-   <p style="color:#ccc;font-size:14px">A collection of our product photography showcasing quality, creativity and attention to detail.</p>
+   <h2 class="ppg-heading">Selected Product Photography Portfolio</h2>
+   <p style="color:#ccc;font-size:14px">Explore product categories photographed by George. Visit the live portfolio to view the full image galleries.</p>
   </div>
   <div class="ppg-gallery-grid">
-   <a href="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85" alt="Luxury perfume product photography"></a>
-   <a href="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700&q=85" alt="Luxury watch photography"></a>
-   <a href="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=85" alt="Fashion shoe photography"></a>
-   <a href="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85" alt="Cosmetics photography"></a>
-   <a href="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700&q=85" alt="Camera photography"></a>
-   <a href="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700&q=85" alt="Jewellery photography"></a>
-   <a href="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=700&q=85" alt="Sunglasses photography"></a>
-   <a href="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=1200" target="_blank"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700&q=85" alt="Food photography"></a>
+   <a href="https://www.productphotocanada.com/jewellery" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85" alt="Luxury perfume product photography"></a>
+   <a href="https://www.productphotocanada.com/fashion-accessories" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700&q=85" alt="Luxury watch photography"></a>
+   <a href="https://www.productphotocanada.com/cosmetics" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=85" alt="Fashion shoe photography"></a>
+   <a href="https://www.productphotocanada.com/furniture" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85" alt="Cosmetics photography"></a>
+   <a href="https://www.productphotocanada.com/food" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700&q=85" alt="Camera photography"></a>
+   <a href="https://www.productphotocanada.com/glass-products" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700&q=85" alt="Jewellery photography"></a>
+   <a href="https://www.productphotocanada.com/metal" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=700&q=85" alt="Sunglasses photography"></a>
+   <a href="https://www.productphotocanada.com/portfolio" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700&q=85" alt="Food photography"></a>
   </div>
   <div class="ppg-center" style="margin-top:30px">
-   <a href="#ppg-contact" class="ppg-btn">View More Gallery →</a>
+   <a href="https://www.productphotocanada.com/portfolio" target="_blank" rel="noopener" class="ppg-btn">Explore Full Portfolio →</a>
   </div>
  </div>
 </section>
@@ -354,15 +366,15 @@
 <section class="ppg-section">
  <div class="ppg-container ppg-why-grid">
   <div>
-   <div class="ppg-label">Why Choose Us</div>
-   <h2 class="ppg-heading">Reasons to Work With Us</h2>
-   <p class="ppg-description">We combine technical expertise with creative vision to deliver outstanding product photography that elevates your brand and helps your business grow.</p>
+   <div class="ppg-label">The Photography Process</div>
+   <h2 class="ppg-heading">Careful Preparation. Precise Photography. Professional Retouching.</h2>
+   <p class="ppg-description">Each project is approached in three phases: preparing and cleaning the products, setting up lighting and photographing each item, then carefully retouching the final images for clear, balanced and professional presentation.</p>
    <ul class="ppg-check-list">
-    <li><span>✓</span> Professional & Reliable Team</li>
-    <li><span>✓</span> High-Quality Product Images</li>
-    <li><span>✓</span> Fast Turnaround Time</li>
-    <li><span>✓</span> Competitive Pricing</li>
-    <li><span>✓</span> Dedicated Customer Support</li>
+    <li><span>✓</span> Pre-production and product preparation</li>
+    <li><span>✓</span> Lighting tailored to each product and material</li>
+    <li><span>✓</span> Careful post-production and retouching</li>
+    <li><span>✓</span> White-background, catalogue and hero images</li>
+    <li><span>✓</span> Studio or on-location photography options</li>
    </ul>
    <a href="#ppg-contact" class="ppg-btn">Let's Work Together →</a>
   </div>
@@ -376,9 +388,9 @@
 <section class="ppg-section ppg-blog" id="ppg-blog">
  <div class="ppg-container">
   <div class="ppg-center">
-   <div class="ppg-label">Our Blog</div>
-   <h2 class="ppg-heading">Photography Tips & Insights</h2>
-   <p class="ppg-description">Expert tips, photography guides and industry insights to help your brand grow.</p>
+   <div class="ppg-label">Photography Insights</div>
+   <h2 class="ppg-heading">Ideas, Techniques & Product Photography Advice</h2>
+   <p class="ppg-description">Read practical guidance from Photography by George on lighting, product preparation and creating effective e-commerce images.</p>
   </div>
   <div class="ppg-blog-grid">
    <article class="ppg-blog-card">
@@ -387,9 +399,9 @@
      <div class="ppg-date"><strong>15</strong>NOV</div>
     </div>
     <div class="ppg-blog-content">
-     <h3>How to Take Stunning Product Photos for E-commerce</h3>
-     <p>Discover practical ways to create beautiful product images that attract customers and build brand trust.</p>
-     <a href="#ppg-contact" class="ppg-read">Read More →</a>
+     <h3>How to Approach Cosmetics Photography</h3>
+     <p>Explore the careful lighting, colour and styling considerations behind cosmetics product photography.</p>
+     <a href="https://www.productphotocanada.com/blog-post/high-end-diamond-jewellery-photography-for-e-commerce-and-luxury-brands" target="_blank" rel="noopener" class="ppg-read">Read Article →</a>
     </div>
    </article>
    <article class="ppg-blog-card">
@@ -398,9 +410,9 @@
      <div class="ppg-date"><strong>10</strong>NOV</div>
     </div>
     <div class="ppg-blog-content">
-     <h3>Top 5 Photography Lighting Tips for Perfect Shots</h3>
-     <p>Learn how lighting, shadows and reflections can transform your product photography.</p>
-     <a href="#ppg-contact" class="ppg-read">Read More →</a>
+     <h3>High-End Diamond Jewellery Photography</h3>
+     <p>Learn why controlled lighting and reflection management are essential for photographing fine jewellery.</p>
+     <a href="https://www.productphotocanada.com/blog-post/high-end-diamond-jewellery-photography-for-e-commerce-and-luxury-brands" target="_blank" rel="noopener" class="ppg-read">Read Article →</a>
     </div>
    </article>
    <article class="ppg-blog-card">
@@ -409,9 +421,9 @@
      <div class="ppg-date"><strong>05</strong>NOV</div>
     </div>
     <div class="ppg-blog-content">
-     <h3>Product Photography Trends for Modern Brands</h3>
-     <p>Explore creative styling and visual trends that make product images stand out online.</p>
-     <a href="#ppg-contact" class="ppg-read">Read More →</a>
+     <h3>Understanding Product Photography Pricing</h3>
+     <p>Project pricing depends on product materials, size, quantity, staging, lighting changes and editing requirements.</p>
+     <a href="https://www.productphotocanada.com/blog-post/high-end-diamond-jewellery-photography-for-e-commerce-and-luxury-brands" target="_blank" rel="noopener" class="ppg-read">Read Article →</a>
     </div>
    </article>
    <article class="ppg-blog-card">
@@ -420,9 +432,9 @@
      <div class="ppg-date"><strong>28</strong>OCT</div>
     </div>
     <div class="ppg-blog-content">
-     <h3>Common Mistakes in Product Photography</h3>
-     <p>Avoid common image-quality issues and learn how to present products professionally.</p>
-     <a href="#ppg-contact" class="ppg-read">Read More →</a>
+     <h3>How to Prepare Products for a Photo Shoot</h3>
+     <p>Product preparation is an important first step before the photo session begins.</p>
+     <a href="https://www.productphotocanada.com/blog-post/high-end-diamond-jewellery-photography-for-e-commerce-and-luxury-brands" target="_blank" rel="noopener" class="ppg-read">Read Article →</a>
     </div>
    </article>
   </div>
@@ -437,13 +449,13 @@
  <div class="ppg-container ppg-testimonial-grid">
   <div>
    <div class="ppg-label">Testimonials</div>
-   <h2 class="ppg-heading">What Our Clients Say</h2>
-   <p class="ppg-description">We love helping businesses present their products with confidence and creativity.</p>
+   <h2 class="ppg-heading">A Professional Standard for Every Product</h2>
+   <p class="ppg-description">From fine jewellery and cosmetics to furniture and industrial products, each shoot is tailored to the subject and the intended use of the images.</p>
   </div>
   <div class="ppg-review">
-   <div class="ppg-stars">★★★★★</div>
-   <blockquote>"Amazing quality and super professional! Our product images look stunning and have helped us present our brand beautifully."</blockquote>
-   <div class="ppg-reviewer">Happy Client <small>Toronto, Ontario</small></div>
+   <div class="ppg-stars">✦</div>
+   <blockquote>“I take responsibility for delivering finished images, with careful editing, colour correction, perspective adjustments and detail retouching.”</blockquote>
+   <div class="ppg-reviewer">George Macinski <small>Certified Master Photographer · Member of Professional Photographers of America</small></div>
   </div>
  </div>
 </section>
@@ -458,11 +470,11 @@
    <a href="#ppg-contact" class="ppg-btn">Ask Us a Question →</a>
   </div>
   <div>
-   <details><summary>What types of products do you photograph?</summary><p>We photograph a wide range of products, including cosmetics, jewellery, fashion accessories, electronics, food, home goods and e-commerce products.</p></details>
-   <details><summary>How long does a product photoshoot take?</summary><p>The time required depends on the number of products, styling requirements and complexity of the project. Contact us to discuss your requirements.</p></details>
-   <details><summary>Do you provide post-processing and editing?</summary><p>Yes, professional image editing and retouching can be discussed according to your project requirements.</p></details>
-   <details><summary>What is your pricing?</summary><p>Pricing depends on the product type, number of images, styling and project requirements. Contact us for a personalized quote.</p></details>
-   <details><summary>Can I send my products to your studio?</summary><p>Get in touch with us to discuss product delivery, shipping and photography arrangements.</p></details>
+   <details><summary>Do you photograph at the client's location or only in a studio?</summary><p>Both options are available. The location depends on the size of the products, the volume of the shoot and the project requirements.</p></details>
+   <details><summary>How do you decide where the photo shoot should take place?</summary><p>Large items such as machinery and furniture, high-volume shoots and staff headshots may be better suited to an on-site session. Smaller tabletop products can often be photographed in the studio.</p></details>
+   <details><summary>Is advanced editing included?</summary><p>Yes. Finished images include advanced editing such as levels and curves, colour correction, perspective adjustments, distortion correction, sharpening and selected-area adjustments.</p></details>
+   <details><summary>How much does product photography cost?</summary><p>Pricing depends on the product, quantity, size, materials, lighting setup, staging and post-production time. Contact George with your project details for a quote.</p></details>
+   <details><summary>What is a hero shot?</summary><p>A hero shot is a strong image that tells the story of a product and can be used as a key image for a website, marketing campaign or advertisement.</p></details>
   </div>
  </div>
 </section>
@@ -475,12 +487,12 @@
    <h2 class="ppg-heading">Let's Work Together</h2>
    <p class="ppg-description">Have a project in mind? Get in touch with us today. Let's create beautiful images for your products.</p>
    <div class="ppg-contact-info">
-    <div><span>☎</span><a href="tel:7057811961">705-781-1961</a></div>
-    <div><span>✉</span><a href="mailto:info@productphotography.ca">info@productphotography.ca</a></div>
-    <div><span>⌖</span>Toronto, Ontario, Canada</div>
+    <div><span>☎</span><a href="tel:+19057811941">905-781-1941</a></div>
+    <div><span>✉</span><a href="mailto:george@photographybygeorge.ca">george@photographybygeorge.ca</a></div>
+    <div><span>⌖</span>Toronto, Ontario · Serving the Greater Toronto Area</div>
    </div>
   </div>
-  <form class="ppg-form" action="mailto:info@productphotography.ca" method="post" enctype="text/plain">
+  <form class="ppg-form" action="mailto:george@photographybygeorge.ca" method="post" enctype="text/plain">
    <h3 style="margin:0 0 20px;font-size:21px">Request a Free Quote</h3>
    <div class="ppg-form-row">
     <input type="text" name="First Name" placeholder="First Name *" required>
@@ -523,9 +535,10 @@
    </div>
   </div>
   <div class="ppg-footer-bottom">
-   © 2026 Product Photography by George. All Rights Reserved.
+   © 2026 Product Photography by George. All Rights Reserved. · Toronto &amp; GTA
   </div>
  </div>
 </footer>
 
 </div>
+<!-- NOTE FOR SITE OWNER: Official live portfolio image URLs were exposed as 1px lazy-load placeholders in the accessible page source. The gallery links now open the matching official live category pages, but the visible thumbnail image URLs are still demo images and must be replaced with original approved portfolio assets before final launch. Official portfolio: https://www.productphotocanada.com/portfolio -->
