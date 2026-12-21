@@ -66,8 +66,8 @@
 /* HERO */
 .ppg-hero{
  position:relative;min-height:500px;display:flex;align-items:center;
- background:linear-gradient(90deg,#fff8f2 0%,rgba(255,248,242,.96) 34%,rgba(255,248,242,.08) 72%),
- url('https://images.unsplash.com/photo-1594035910387-fea47794261f?w=1800&q=90') center 48%/cover;
+ background:linear-gradient(90deg,rgba(255,248,242,.97) 0%,rgba(255,248,242,.86) 32%,rgba(255,248,242,.12) 70%),
+ url('product-photo-canada-assets/hero-guess-perfume.webp') center 48%/cover;
 }
 .ppg-hero-content{width:50%;max-width:600px;padding:65px 0}
 .ppg-hero h1{font-size:clamp(42px,6vw,76px);line-height:.99;letter-spacing:-3px;margin:15px 0;font-weight:800}
@@ -250,15 +250,131 @@
  .ppg-footer-top{justify-content:center;text-align:center}
  .ppg-footer-links{justify-content:center}
 }
+
+
+/* ===== PREMIUM REDESIGN OVERRIDES ===== */
+.ppg-site{--orange:#c56a42;--dark:#171614;--light:#f5f0e9;color:#25231f;font-family:'DM Sans',sans-serif}
+.ppg-container{max-width:1320px;width:88%}
+.ppg-section{padding:104px 0}
+.ppg-label{font-size:11px;letter-spacing:2.8px;color:#b96843}
+.ppg-heading{font-family:'Playfair Display',Georgia,serif;font-size:clamp(34px,4vw,56px);font-weight:600;letter-spacing:-1.1px;line-height:1.08;margin:14px 0 20px}
+.ppg-description{font-size:15px;line-height:1.95;color:#77716a;max-width:680px}
+.ppg-btn{background:#b96843;border-color:#b96843;border-radius:3px;padding:16px 27px;letter-spacing:.4px;font-size:12px;text-transform:uppercase}
+.ppg-btn:hover{background:#25231f;border-color:#25231f}
+.ppg-outline{border-radius:3px;padding:15px 26px;text-transform:uppercase;letter-spacing:.4px;font-size:12px}
+/* header */
+.ppg-header{background:rgba(255,255,255,.97);border-bottom:1px solid #eee9e2;position:sticky;top:0;backdrop-filter:blur(12px)}
+.ppg-nav{min-height:94px}
+.ppg-logo{min-width:220px;gap:12px}
+.ppg-logo-icon{width:46px;height:46px;border:1px solid #b96843;color:#b96843;font-size:20px}
+.ppg-logo-text{font-family:'Playfair Display',Georgia,serif;font-size:21px;font-weight:600;letter-spacing:.1px}
+.ppg-logo-text small{font-family:'DM Sans',sans-serif;font-size:9px;letter-spacing:5px;color:#b96843}
+.ppg-menu{gap:25px}
+.ppg-menu a{font-size:10px;letter-spacing:1.1px;color:#4f4b46}
+.ppg-header-right{gap:20px}
+.ppg-phone{font-size:12px;color:#34312d}
+/* hero */
+.ppg-hero{min-height:690px;background-image:linear-gradient(90deg,rgba(22,21,19,.91) 0%,rgba(22,21,19,.75) 42%,rgba(22,21,19,.12) 100%),url('https://images.unsplash.com/photo-1594035910387-fea47794261f?w=2000&q=90');background-position:center;background-size:cover;color:#fff}
+.ppg-hero-content{width:57%;max-width:720px;padding:105px 0 115px}
+.ppg-hero .ppg-label{color:#e6a17f}
+.ppg-hero h1{font-family:'Playfair Display',Georgia,serif;font-size:clamp(54px,7vw,92px);font-weight:500;letter-spacing:-2px;line-height:.99;margin:22px 0}
+.ppg-hero h1 em{color:#e6a17f;font-weight:600}
+.ppg-hero h3{font-size:15px;font-weight:500;letter-spacing:.3px;color:#f0e8df;margin:22px 0 12px}
+.ppg-hero p{color:#e0d9d1;font-size:15px;max-width:540px;line-height:1.9}
+.ppg-hero .ppg-outline{background:transparent;border-color:rgba(255,255,255,.6);color:white}
+.ppg-trust{color:#e2d9d0;font-size:11px;letter-spacing:.3px}
+.ppg-trust strong{color:#e6a17f}
+.ppg-hero-shape{width:420px;height:420px;border-color:rgba(255,255,255,.17);right:12%;top:18%}
+/* about */
+#ppg-about{background:#fff}
+.ppg-about-grid{grid-template-columns:.95fr 1.2fr .85fr;gap:48px}
+.ppg-about-image{height:490px;border-radius:2px;position:relative}
+.ppg-about-image:after{content:'';position:absolute;left:18px;bottom:-18px;width:65%;height:65%;border:1px solid #c58a6e;z-index:0;pointer-events:none}
+.ppg-about-image img{position:relative;z-index:1}
+.ppg-about-grid>div:nth-child(2){padding:12px 0}
+.ppg-about-points{border-left:1px solid #e9e2da;padding-left:30px}
+.ppg-point{font-size:12px;color:#514c46;margin:22px 0;line-height:1.5}
+.ppg-point-icon{background:#f4eae3;color:#b96843;border-radius:2px}
+/* services */
+.ppg-services{background:#f5f1eb}
+.ppg-services .ppg-center .ppg-description{margin:0 auto}
+.ppg-service-grid{grid-template-columns:repeat(3,1fr);gap:1px;background:#e5ddd3;border:1px solid #e5ddd3;margin-top:55px}
+.ppg-service-card{border:0;border-radius:0;box-shadow:none;text-align:left;padding:35px 32px;background:#fbfaf8;min-height:205px}
+.ppg-service-card:hover{transform:none;background:#fff;box-shadow:inset 0 -3px #b96843}
+.ppg-service-icon{font-size:27px;color:#b96843;margin-bottom:24px}
+.ppg-service-card h3{font-family:'Playfair Display',Georgia,serif;font-size:21px;font-weight:600;margin-bottom:12px}
+.ppg-service-card p{font-size:12px;line-height:1.8;color:#77716a}
+/* gallery */
+.ppg-gallery{background:#1d1c1a;padding:105px 0}
+.ppg-gallery .ppg-heading{color:#fff}
+.ppg-gallery .ppg-label{color:#d99775}
+.ppg-gallery-grid{grid-template-columns:1.25fr 1fr 1fr 1fr;grid-template-rows:230px 230px;gap:8px;margin-top:48px}
+.ppg-gallery-grid a{border-radius:0}
+.ppg-gallery-grid a:first-child{grid-row:span 2}
+.ppg-gallery-grid a:after{content:'Explore Category ↗';background:rgba(24,22,20,.55);font-size:11px;letter-spacing:1px;text-transform:uppercase}
+.ppg-gallery-grid img{filter:saturate(.82)}
+/* process */
+.ppg-why-grid{gap:80px}
+.ppg-why-image{height:490px;border-radius:2px}
+.ppg-check-list li{font-size:13px;color:#514c46;margin:19px 0}
+.ppg-check-list li span{color:#b96843}
+/* blog */
+.ppg-blog{background:#f5f1eb}
+.ppg-blog-grid{grid-template-columns:repeat(3,1fr);gap:18px}
+.ppg-blog-card{border-radius:2px;box-shadow:none;border:1px solid #e9e2da}
+.ppg-blog-img{height:230px}
+.ppg-date{background:#b96843;border-radius:0}
+.ppg-blog-content{padding:26px}
+.ppg-blog-content h3{font-family:'Playfair Display',Georgia,serif;font-size:21px;font-weight:600}
+.ppg-blog-content p{font-size:12px;line-height:1.8}
+.ppg-read{color:#b96843!important;text-transform:uppercase;letter-spacing:.8px;font-size:10px}
+/* credentials */
+.ppg-testimonials{background:#fff}
+.ppg-testimonial-grid{grid-template-columns:.8fr 1.2fr;gap:70px}
+.ppg-review{background:#f5f1eb;border:0;border-left:3px solid #b96843;border-radius:0;padding:48px}
+.ppg-review blockquote{font-family:'Playfair Display',Georgia,serif;font-size:27px;line-height:1.5;color:#3b3732}
+.ppg-stars{color:#b96843}
+/* FAQ */
+.ppg-faq{background:#f5f1eb}
+.ppg-faq-grid{gap:85px}
+.ppg-faq details{border:0;border-bottom:1px solid #e2d9cf;border-radius:0;padding:22px 4px;background:transparent;margin:0}
+.ppg-faq summary{font-size:13px;color:#35312c}
+.ppg-faq details p{font-size:12px;line-height:1.9;color:#77716a;max-width:650px}
+/* contact/footer */
+.ppg-contact{background:#1d1c1a;padding:100px 0}
+.ppg-contact .ppg-heading{color:white}
+.ppg-contact .ppg-label{color:#d99775}
+.ppg-contact-info div{font-size:13px;color:#e5ded6}
+.ppg-form{border-radius:2px;padding:42px;box-shadow:0 20px 70px rgba(0,0,0,.2)}
+.ppg-form h3{font-family:'Playfair Display',Georgia,serif!important;font-size:29px!important;font-weight:600}
+.ppg-form input,.ppg-form textarea{border:0;border-bottom:1px solid #ddd;border-radius:0;padding:15px 4px;background:#fff;font-size:12px}
+.ppg-form input:focus,.ppg-form textarea:focus{outline:0;border-bottom-color:#b96843}
+.ppg-footer{background:#11100f;padding:48px 0 24px}
+.ppg-footer-bottom{letter-spacing:.3px}
+@media(max-width:1050px){.ppg-menu{gap:13px}.ppg-header-right .ppg-btn{display:none}.ppg-about-grid{grid-template-columns:1fr 1.2fr}.ppg-about-points{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);border:0;padding:0}.ppg-gallery-grid{grid-template-columns:repeat(4,1fr)} }
+@media(max-width:700px){
+ .ppg-section{padding:68px 0}.ppg-container{width:90%}.ppg-nav{min-height:auto;padding:17px 0;justify-content:space-between;flex-wrap:wrap}.ppg-logo{justify-content:flex-start;min-width:0}.ppg-header-right{width:auto}.ppg-phone{font-size:10px}.ppg-header-right .ppg-btn{display:none}
+ .ppg-menu{display:none;order:3;width:100%;flex-direction:column;align-items:flex-start;padding:18px 0 5px;border-top:1px solid #eee;margin-top:12px}.ppg-menu.is-open{display:flex}.ppg-menu a{font-size:11px;padding:5px 0}
+ .ppg-menu-toggle{display:block;order:2;margin-left:auto;font-size:25px}
+ .ppg-hero{min-height:620px;background-position:60% center}.ppg-hero:before{background:rgba(18,17,15,.35)}.ppg-hero-content{width:100%;padding:90px 0}.ppg-hero h1{font-size:clamp(49px,13vw,68px);letter-spacing:-1.5px}.ppg-hero p{font-size:13px}.ppg-hero-shape{width:230px;height:230px;right:-70px;top:12%}
+ .ppg-about-grid,.ppg-why-grid,.ppg-testimonial-grid,.ppg-faq-grid,.ppg-contact-grid{grid-template-columns:1fr;gap:32px}.ppg-about-image,.ppg-why-image{height:320px}.ppg-about-points{grid-template-columns:1fr 1fr;gap:3px 12px}.ppg-point{margin:10px 0;font-size:11px}.ppg-service-grid{grid-template-columns:1fr 1fr}.ppg-service-card{padding:25px 18px;min-height:190px}.ppg-service-card h3{font-size:18px}.ppg-gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:repeat(4,145px)}.ppg-gallery-grid a:first-child{grid-row:span 2}.ppg-blog-grid{grid-template-columns:1fr}.ppg-blog-img{height:220px}.ppg-review{padding:28px}.ppg-review blockquote{font-size:22px}.ppg-form{padding:26px 20px}.ppg-form-row{grid-template-columns:1fr;gap:0}.ppg-footer-top{justify-content:flex-start;text-align:left}.ppg-footer-links{justify-content:flex-start;gap:14px}.ppg-footer .ppg-logo{justify-content:flex-start}
+}
+
+
+/* OFFICIAL LOGO */
+.ppg-site .ppg-logo{display:flex;align-items:center;justify-content:flex-start;min-width:0;flex:0 0 auto;gap:0}
+.ppg-site .ppg-logo img{display:block;width:158px;height:70px;max-width:100%;object-fit:contain;object-position:left center}
+.ppg-site .ppg-footer-logo img{width:170px;height:76px;object-position:left center}
+@media(max-width:700px){.ppg-site .ppg-logo img{width:142px;height:60px}.ppg-site .ppg-footer-logo img{width:155px;height:68px}}
 </style>
 
 <!-- HEADER -->
 <header class="ppg-header">
  <div class="ppg-container ppg-nav">
-  <a href="#ppg-home" class="ppg-logo">
-   <div class="ppg-logo-icon">◉</div>
-   <div class="ppg-logo-text">Product<br>Photography<small>BY GEORGE</small></div>
+  <a href="#ppg-home" class="ppg-logo" aria-label="Product Photography by George - Home">
+   <img src="product-photo-canada-assets/product-photo-by-george-logo.webp" alt="Product Photography by George logo">
   </a>
+  <button class="ppg-menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" onclick="const m=this.parentElement.querySelector('.ppg-menu');m.classList.toggle('is-open');this.setAttribute('aria-expanded',m.classList.contains('is-open'));this.textContent=m.classList.contains('is-open')?'×':'☰';">☰</button>
   <nav class="ppg-menu">
    <a href="#ppg-home">HOME</a>
    <a href="#ppg-services">SERVICES</a>
@@ -347,14 +463,14 @@
    <p style="color:#ccc;font-size:14px">Explore product categories photographed by George. Visit the live portfolio to view the full image galleries.</p>
   </div>
   <div class="ppg-gallery-grid">
-   <a href="https://www.productphotocanada.com/jewellery" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1594035910387-fea47794261f?w=700&q=85" alt="Luxury perfume product photography"></a>
+   <a href="https://www.productphotocanada.com/jewellery" target="_blank" rel="noopener"><img src="product-photo-canada-assets/hero-guess-perfume.webp" alt="GUESS perfume product photography"></a>
    <a href="https://www.productphotocanada.com/fashion-accessories" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=700&q=85" alt="Luxury watch photography"></a>
    <a href="https://www.productphotocanada.com/cosmetics" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=85" alt="Fashion shoe photography"></a>
-   <a href="https://www.productphotocanada.com/furniture" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85" alt="Cosmetics photography"></a>
+   <a href="https://www.productphotocanada.com/furniture" target="_blank" rel="noopener"><img src="product-photo-canada-assets/cosmetics-mame-naturals.webp" alt="MaMe Naturals cosmetics product photography"></a>
    <a href="https://www.productphotocanada.com/food" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700&q=85" alt="Camera photography"></a>
    <a href="https://www.productphotocanada.com/glass-products" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1611652022419-a9419f74343d?w=700&q=85" alt="Jewellery photography"></a>
    <a href="https://www.productphotocanada.com/metal" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=700&q=85" alt="Sunglasses photography"></a>
-   <a href="https://www.productphotocanada.com/portfolio" target="_blank" rel="noopener"><img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=700&q=85" alt="Food photography"></a>
+   <a href="https://www.productphotocanada.com/portfolio" target="_blank" rel="noopener"><img src="product-photo-canada-assets/food-balsamic-products.webp" alt="Balsamic food and beverage product photography"></a>
   </div>
   <div class="ppg-center" style="margin-top:30px">
    <a href="https://www.productphotocanada.com/portfolio" target="_blank" rel="noopener" class="ppg-btn">Explore Full Portfolio →</a>
@@ -396,18 +512,18 @@
    <article class="ppg-blog-card">
     <div class="ppg-blog-img">
      <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=700&q=85" alt="Product photography camera">
-     <div class="ppg-date"><strong>15</strong>NOV</div>
+     <div class="ppg-date"><strong>01</strong>GUIDE</div>
     </div>
     <div class="ppg-blog-content">
      <h3>How to Approach Cosmetics Photography</h3>
      <p>Explore the careful lighting, colour and styling considerations behind cosmetics product photography.</p>
-     <a href="https://www.productphotocanada.com/blog-post/high-end-diamond-jewellery-photography-for-e-commerce-and-luxury-brands" target="_blank" rel="noopener" class="ppg-read">Read Article →</a>
+     <a href="https://www.productphotocanada.com/blog-post/how-to-approach-cosmetics-photography" target="_blank" rel="noopener" class="ppg-read">Read Article →</a>
     </div>
    </article>
    <article class="ppg-blog-card">
     <div class="ppg-blog-img">
      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=700&q=85" alt="Professional studio photography">
-     <div class="ppg-date"><strong>10</strong>NOV</div>
+     <div class="ppg-date"><strong>02</strong>GUIDE</div>
     </div>
     <div class="ppg-blog-content">
      <h3>High-End Diamond Jewellery Photography</h3>
@@ -417,8 +533,8 @@
    </article>
    <article class="ppg-blog-card">
     <div class="ppg-blog-img">
-     <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=700&q=85" alt="Beauty product photography trends">
-     <div class="ppg-date"><strong>05</strong>NOV</div>
+     <img src="product-photo-canada-assets/cosmetics-mame-naturals.webp" alt="MaMe Naturals beauty product photography">
+     <div class="ppg-date"><strong>03</strong>GUIDE</div>
     </div>
     <div class="ppg-blog-content">
      <h3>Understanding Product Photography Pricing</h3>
@@ -429,7 +545,7 @@
    <article class="ppg-blog-card">
     <div class="ppg-blog-img">
      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=700&q=85" alt="Product photography mistakes">
-     <div class="ppg-date"><strong>28</strong>OCT</div>
+     <div class="ppg-date"><strong>04</strong>GUIDE</div>
     </div>
     <div class="ppg-blog-content">
      <h3>How to Prepare Products for a Photo Shoot</h3>
@@ -514,9 +630,8 @@
 <footer class="ppg-footer">
  <div class="ppg-container">
   <div class="ppg-footer-top">
-   <a href="#ppg-home" class="ppg-logo" style="color:white">
-    <div class="ppg-logo-icon">◉</div>
-    <div class="ppg-logo-text">Product<br>Photography<small>BY GEORGE</small></div>
+   <a href="#ppg-home" class="ppg-logo ppg-footer-logo" aria-label="Product Photography by George - Home">
+    <img src="product-photo-canada-assets/product-photo-by-george-logo.webp" alt="Product Photography by George logo">
    </a>
    <div class="ppg-footer-links">
     <a href="#ppg-home">Home</a>
@@ -541,4 +656,4 @@
 </footer>
 
 </div>
-<!-- NOTE FOR SITE OWNER: Official live portfolio image URLs were exposed as 1px lazy-load placeholders in the accessible page source. The gallery links now open the matching official live category pages, but the visible thumbnail image URLs are still demo images and must be replaced with original approved portfolio assets before final launch. Official portfolio: https://www.productphotocanada.com/portfolio -->
+<!-- IMAGE NOTE: Replace the current temporary demo photography URLs with George’s approved original portfolio images before publishing. -->
