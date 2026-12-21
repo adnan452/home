@@ -204,6 +204,140 @@
 .ppg-reviewer{font-weight:800;font-size:13px}
 .ppg-reviewer small{display:block;font-weight:400;color:#888;margin-top:5px}
 
+
+.ppg-quote-section {
+  width: 100%;
+  padding: 65px 20px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.ppg-quote-slider {
+  max-width: 1150px;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.ppg-quote-slide {
+  display: none;
+  animation: quoteFade 0.8s ease;
+}
+
+.ppg-quote-slide.active {
+  display: block;
+}
+
+.ppg-quote-card {
+  background: #f4f1e9;
+  border-left: 3px solid #b8734e;
+  padding: 55px 50px;
+  min-height: 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.quote-star {
+  color: #b8734e;
+  font-size: 25px;
+  margin-bottom: 20px;
+}
+
+.ppg-quote-card blockquote {
+  color: #302b27;
+  font-family: Georgia, serif;
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: bold;
+  font-style: italic;
+  line-height: 1.4;
+  margin: 0 0 20px;
+}
+
+.ppg-quote-card h4 {
+  color: #292929;
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0 0 7px;
+}
+
+.ppg-quote-card p {
+  color: #888;
+  font-size: 12px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.ppg-quote-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  margin-top: 25px;
+}
+
+.ppg-quote-controls button {
+  width: 38px;
+  height: 38px;
+  border: 1px solid #b8734e;
+  background: transparent;
+  color: #b8734e;
+  border-radius: 50%;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all .3s ease;
+}
+
+.ppg-quote-controls button:hover {
+  background: #b8734e;
+  color: #fff;
+}
+
+.quote-dots {
+  display: flex;
+  gap: 8px;
+}
+
+.quote-dot {
+  width: 9px;
+  height: 9px;
+  border: none !important;
+  padding: 0;
+  border-radius: 50%;
+  background: #ccc !important;
+  cursor: pointer;
+}
+
+.quote-dot.active {
+  background: #b8734e !important;
+  transform: scale(1.3);
+}
+
+@keyframes quoteFade {
+  from { opacity: 0; transform: translateX(15px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+@media(max-width: 767px) {
+  .ppg-quote-section {
+    padding: 40px 15px;
+  }
+
+  .ppg-quote-card {
+    padding: 35px 25px;
+    min-height: 280px;
+  }
+
+  .ppg-quote-card blockquote {
+    font-size: 22px;
+  }
+
+  .ppg-quote-card p {
+    font-size: 11px;
+  }
+}
+
 /* FAQ */
 .ppg-faq{background:#f8f8f8}
 .ppg-faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:start}
@@ -806,7 +940,7 @@
 </section>
 
 <!-- TESTIMONIALS -->
-<section class="ppg-section ppg-testimonials">
+<!-- <section class="ppg-section ppg-testimonials">
  <div class="ppg-container ppg-testimonial-grid">
   <div>
    <div class="ppg-label">Testimonials</div>
@@ -819,7 +953,45 @@
    <div class="ppg-reviewer">George Macinski <small>Certified Master Photographer · Member of Professional Photographers of America</small></div>
   </div>
  </div>
+</section> -->
+
+  
+<!-- TESTIMONIAL CAROUSEL -->
+<section class="ppg-quote-section">
+
+  <div class="ppg-quote-slider">
+
+    <!-- SLIDE 1 -->
+    <div class="ppg-quote-slide active">
+      <div class="ppg-quote-card">
+        <span class="quote-star">✦</span>
+
+        <blockquote>
+          “I take responsibility for delivering finished images,
+          with careful editing, colour correction, perspective
+          adjustments and detail retouching.”
+        </blockquote>
+
+        <h4>George Macinski</h4>
+        <p>Certified Master Photographer · Member of Professional Photographers of America</p>
+      </div>
+    </div>
+
+    <!-- ADD MORE SLIDES HERE WHEN YOU HAVE MORE QUOTES -->
+
+  </div>
+
+  <!-- CONTROLS -->
+  <div class="ppg-quote-controls">
+    <button class="quote-prev" aria-label="Previous slide">&#8592;</button>
+    <div class="quote-dots"></div>
+    <button class="quote-next" aria-label="Next slide">&#8594;</button>
+  </div>
+
 </section>
+
+
+
 
 <!-- FAQ -->
 <section class="ppg-section ppg-faq" id="ppg-faq">
@@ -962,7 +1134,66 @@ I always deliver products ready for use.  I take full responsibility for the bes
     <p>Professional Product Photography · Toronto & GTA</p>
   </div>
 </footer>
+<script>
+document.addEventListener("DOMContentLoaded", function () {
 
+  const section = document.querySelector(".ppg-quote-section");
+  if (!section) return;
+
+  const slides = section.querySelectorAll(".ppg-quote-slide");
+  const dotsContainer = section.querySelector(".quote-dots");
+  const prev = section.querySelector(".quote-prev");
+  const next = section.querySelector(".quote-next");
+
+  let current = 0;
+  let timer;
+
+  slides.forEach((slide, index) => {
+    const dot = document.createElement("button");
+    dot.className = "quote-dot" + (index === 0 ? " active" : "");
+    dot.setAttribute("aria-label", "Go to slide " + (index + 1));
+
+    dot.addEventListener("click", () => {
+      showSlide(index);
+      restartTimer();
+    });
+
+    dotsContainer.appendChild(dot);
+  });
+
+  const dots = dotsContainer.querySelectorAll(".quote-dot");
+
+  function showSlide(index) {
+    slides[current].classList.remove("active");
+    dots[current].classList.remove("active");
+
+    current = (index + slides.length) % slides.length;
+
+    slides[current].classList.add("active");
+    dots[current].classList.add("active");
+  }
+
+  function restartTimer() {
+    clearInterval(timer);
+    if (slides.length > 1) {
+      timer = setInterval(() => showSlide(current + 1), 5000);
+    }
+  }
+
+  prev.addEventListener("click", () => {
+    showSlide(current - 1);
+    restartTimer();
+  });
+
+  next.addEventListener("click", () => {
+    showSlide(current + 1);
+    restartTimer();
+  });
+
+  restartTimer();
+
+});
+</script>
 
 </div>
 <!-- User-supplied original images are stored in product-photo-canada-assets/. Keep this folder beside index.html. -->
